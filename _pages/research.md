@@ -7,6 +7,7 @@ author_profile: true
 
 ## Dissertation Papers
 {: .research-section-title}
+*(submitted November 2026)*
 
 <article class="research-paper" markdown="1">
 
