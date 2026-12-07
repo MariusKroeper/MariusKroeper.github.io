@@ -55,19 +55,6 @@ author_profile: true
 
 <article class="research-paper" markdown="1">
 
-### School Reassignment and Political Adaptation
-{: .research-title}
-
-*Single-authored · Work in progress*
-{: .research-meta}
-
-**Abstract.** This project examines whether residents' political affiliations adapt to school communities to which they become institutionally connected, even without residential moves. I reconstruct public-school reassignment events in North Carolina and link historical school-attendance boundaries to longitudinal voter-registration records, geocoded residences, and neighborhood characteristics. The design compares reassigned residents with residents remaining in the original school community, relating subsequent party-registration changes to the destination community's prior political orientation. Results suggest directional adaptation in adult party registration. Endogenous boundary changes, limited district-level variation, and incomplete validation of reassignment events mean the evidence does not yet establish a causal effect. The project investigates how institutional ties may shape political geography independently of residential mobility.
-{: .research-abstract}
-
-</article>
-
-<article class="research-paper" markdown="1">
-
 ### A Year in College, a Lifetime of Party? Evidence from North Carolina Voter Registrations
 {: .research-title}
 
@@ -75,6 +62,19 @@ author_profile: true
 {: .research-meta}
 
 **Abstract.** We examine how exposure to a new social environment shapes political affiliation and its persistence. Using statewide North Carolina voter records from 2008 to 2026, we identify 198,323 likely students at 55 colleges. School-entry rules generate variation in predicted college exposure at the first eligible general election. Within college-by-election cohorts, an additional year of exposure increases Democratic affiliation by 1.70 percentage points. The initial affiliation difference exhibits substantial persistence, with 80 percent remaining six years later and 57 percent eight years later among continuously observed registrants. Evidence of persistence beyond eight years is inconclusive. Individual affiliation differences persist even as residential political environments converge after predicted college completion.
+{: .research-abstract}
+
+</article>
+
+<article class="research-paper" markdown="1">
+
+### School Reassignment and Political Adaptation
+{: .research-title}
+
+*Single-authored · Work in progress*
+{: .research-meta}
+
+**Abstract.** This project examines whether residents' political affiliations adapt to school communities to which they become institutionally connected, even without residential moves. I reconstruct public-school reassignment events in North Carolina and link historical school-attendance boundaries to longitudinal voter-registration records, geocoded residences, and neighborhood characteristics. The design compares reassigned residents with residents remaining in the original school community, relating subsequent party-registration changes to the destination community's prior political orientation. Results suggest directional adaptation in adult party registration. Endogenous boundary changes, limited district-level variation, and incomplete validation of reassignment events mean the evidence does not yet establish a causal effect. The project investigates how institutional ties may shape political geography independently of residential mobility.
 {: .research-abstract}
 
 </article>
