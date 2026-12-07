@@ -68,13 +68,13 @@ author_profile: true
 
 <article class="research-paper" markdown="1">
 
-### A Year of College, a Lifetime of Party? Evidence from North Carolina Voter Registrations
+### A Year in College, a Lifetime of Party? Evidence from North Carolina Voter Registrations
 {: .research-title}
 
-*With [Sarah Listabarth](https://sarahlistabarth.github.io/) · Work in progress*
+*With [Sarah Listabarth](https://sarahlistabarth.github.io/)* · [Latest version (PDF)](/files/Kroeper_Listabarth_College_Draft.pdf)
 {: .research-meta}
 
-**Abstract.** We examine how time spent in a college environment before a student's first general election relates to initial party affiliation. Using repeated North Carolina voter-registration records from 2008 to 2026, we identify likely college students from address histories and infer differences in the time spent at college before their first general election. We compare students with longer and shorter predicted exposure, controlling for their home areas and using inferred family connections for additional comparisons. In the main specifications, longer exposure is associated with a 1.2–1.4-percentage-point higher probability of Democratic registration, with some persistence into later elections. The study investigates political socialization during the transition into the electorate, while recognizing the limitations of inferred college attendance and nonrandom exposure.
+**Abstract.** We examine how exposure to a new social environment shapes political affiliation and its persistence. Using statewide North Carolina voter records from 2008 to 2026, we identify 198,323 likely students at 55 colleges. School-entry rules generate variation in predicted college exposure at the first eligible general election. Within college-by-election cohorts, an additional year of exposure increases Democratic affiliation by 1.70 percentage points. The initial affiliation difference exhibits substantial persistence, with 80 percent remaining six years later and 57 percent eight years later among continuously observed registrants. Evidence of persistence beyond eight years is inconclusive. Individual affiliation differences persist even as residential political environments converge after predicted college completion.
 {: .research-abstract}
 
 </article>
