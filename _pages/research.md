@@ -24,7 +24,7 @@ author_profile: true
 
 <article class="research-paper" markdown="1">
 
-### After Berlin's Electoral Breakdown: Voting and Precinct Organization
+### After Berlin's Electoral Breakdown: Persistent Effects on In-Person Participation
 {: .research-title}
 
 *Single-authored* · [Latest version (PDF)](/files/Kroeper_AfterBreakdown.pdf)
